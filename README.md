@@ -1,11 +1,33 @@
 👋 Hi, I'm @RobLee
 
-A systems strategist focused on creating architectures that connect intelligence, security, and purpose. Over time, the work evolved from technical precision to integrative design, aligning structure, reasoning, and ethical reflection into coherent frameworks.
+I build systems, protocols, and frameworks at the point where intelligence, security, autonomy, and accountability start arguing with each other in a terminal window.
 
-Each project builds on a shared foundation of communication, autonomy, and accountability in intelligent systems.
+My work began with technical precision and old-school network thinking, then escaped containment and turned into something broader: architectures for intelligent systems that can communicate, reason, adapt, and remain accountable when things get messy.
 
-IICP – Intent-based Inter-agent Communication Protocol explores how independent AI agents can exchange intent, context, and purpose securely and efficiently, forming the basis for scalable, transparent collaboration between intelligent systems.
+Where others see isolated tools, I see protocols, failure domains, routing layers, trust boundaries, governance loops, and at least one missing checklist quietly screaming in the corner.
 
-ANEOS – Artificial Near-Earth Object Suite investigates anomalous behaviors in celestial trajectories, applying analytical methods to evaluate whether observed motion patterns could reflect engineered or non-random influences.
+Each project builds on a shared foundation:
 
-The guiding principle remains to design systems where complexity serves clarity, and technology enhances human understanding rather than obscuring it. The current focus is on advancing architectures that can communicate, reason, and evolve responsibly, within frameworks built on transparency and long-term trust.
+Intelligent systems should not only compute.
+
+They should communicate clearly, preserve autonomy, expose assumptions, respect constraints, and fail in ways that can actually be understood by humans.
+
+**IICP, Intent-based Inter-agent Communication Protocol**  
+IICP explores how independent AI agents can discover capabilities by intent instead of hardcoded endpoints, exchange context securely, and collaborate across distributed systems. The goal is a resilient communication layer for agentic infrastructure where trust, routing, constraints, observability, and accountability are not afterthoughts, but part of the protocol envelope.
+
+**ANEOS, Artificial Near-Earth Object Suite**  
+ANEOS investigates anomalous behaviors in celestial trajectories by applying structured analytical methods to assess whether observed motion patterns may reflect engineered, non-random, or otherwise unusual influences. It is exploratory, evidence-focused, and built to separate signal from cosmic nonsense without pretending the universe filed proper documentation.
+
+Across my work, the guiding principle is simple:
+
+Complexity should serve clarity.
+
+Technology should enhance human understanding, not bury it under abstraction, hype, or opaque automation.
+
+I am not here to optimize a funnel, worship a dashboard, or rename common sense into a SaaS feature.
+
+I am here to build frameworks, question assumptions, audit the machine, document the blast radius, and ask why nobody brought proper change control.
+
+Others build with Lego.
+
+I am trying to help design the future infrastructure for intelligent systems, preferably before the robots start improvising governance.
