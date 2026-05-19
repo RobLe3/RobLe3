@@ -31,3 +31,7 @@ I am here to build frameworks, question assumptions, audit the machine, document
 Others build with Lego.
 
 I am trying to help design the future infrastructure for intelligent systems, preferably before the robots start improvising governance.
+
+Cheers
+
+Rob
