@@ -1,37 +1,41 @@
-👋 Hi, I'm @RobLee
+👋 Hi, I’m @RobLe3
 
-I build systems, protocols, and frameworks at the point where intelligence, security, autonomy, and accountability start arguing with each other in a terminal window.
+I design open protocols and systems at the intersection of intelligence, autonomy, security, and accountability, the places where agents have to talk to one another without a central owner deciding when the conversation is over.
 
-My work began with technical precision and old-school network thinking, then escaped containment and turned into something broader: architectures for intelligent systems that can communicate, reason, adapt, and remain accountable when things get messy.
+My work started with classical network thinking and technical precision. It grew into something more deliberate: communication layers for intelligent systems that can discover, coordinate, and remain legible when things get messy.
 
-Where others see isolated tools, I see protocols, failure domains, routing layers, trust boundaries, governance loops, and at least one missing checklist quietly screaming in the corner.
+Where others see isolated tools or platform APIs, I see protocols, failure domains, routing layers, trust boundaries, and the quiet necessity of keeping the substrate open.
 
-Each project builds on a shared foundation:
+## IICP: Intent-based Inter-agent Communication Protocol
 
-Intelligent systems should not only compute.
+IICP is an open, Apache 2.0 licensed protocol that enables independent AI agents and compute nodes to discover one another by intent rather than through hardcoded endpoints, route work directly between participants, and collaborate across distributed systems.
 
-They should communicate clearly, preserve autonomy, expose assumptions, respect constraints, and fail in ways that can actually be understood by humans.
+Discovery is lightweight, and task payloads do not pass through the directory. Once a suitable provider has been identified, the task is sent directly to its execution endpoint.
 
-**IICP, Intent-based Inter-agent Communication Protocol**  
-IICP explores how independent AI agents can discover capabilities by intent instead of hardcoded endpoints, exchange context securely, and collaborate across distributed systems. The goal is a resilient communication layer for agentic infrastructure where trust, routing, constraints, observability, and accountability are not afterthoughts, but part of the protocol envelope.
+Trust signals, QoS, constraints, observability, receipts, reputation, and accountability are treated as protocol concerns rather than external afterthoughts.
 
-**ANEOS, Artificial Near-Earth Object Suite**  
-ANEOS investigates anomalous behaviors in celestial trajectories by applying structured analytical methods to assess whether observed motion patterns may reflect engineered, non-random, or otherwise unusual influences. It is exploratory, evidence-focused, and built to separate signal from cosmic nonsense without pretending the universe filed proper documentation.
+The design goal is simple and structural: a resilient communication layer for agentic infrastructure that remains open, inspectable, and resistant to enclosure, one that independent participants can find, use, build upon, and eventually help steward.
 
-Across my work, the guiding principle is simple:
+## ANEOS: Artificial Near-Earth Object Suite
+
+ANEOS applies structured analytical methods to anomalous celestial trajectories, separating signal from noise without assuming that the universe filed the proper paperwork.
+
+It is exploratory, evidence-focused, and deliberately cautious about extraordinary claims.
+
+## Across everything
 
 Complexity should serve clarity.
 
-Technology should enhance human understanding, not bury it under abstraction, hype, or opaque automation.
+Technology should enhance understanding, not bury it beneath abstraction or opaque automation.
 
-I am not here to optimize a funnel, worship a dashboard, or rename common sense into a SaaS feature.
+Open protocols should remain open.
 
-I am here to build frameworks, question assumptions, audit the machine, document the blast radius, and ask why nobody brought proper change control.
+I am not here to optimize a funnel or rename common sense as a SaaS feature.
+
+I am here to keep the connective tissue for intelligent systems free, inspectable, and difficult to capture, so that what grows on top of it can remain greater than the sum of its parts.
 
 Others build with Lego.
 
-I am trying to help design the future infrastructure for intelligent systems, preferably before the robots start improvising governance.
+I am trying to leave the future infrastructure for intelligent systems in a state where the agents themselves can keep building.
 
 Cheers
-
-Rob
