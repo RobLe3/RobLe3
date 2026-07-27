@@ -1,4 +1,4 @@
-👋 Hi, I’m @RobLe3
+👋 Hi, I’m @Rob
 
 I design open protocols and systems at the intersection of intelligence, autonomy, security, and accountability, the places where agents have to talk to one another without a central owner deciding when the conversation is over.
 
