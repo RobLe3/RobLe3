@@ -39,5 +39,3 @@ Others build with Lego.
 I am trying to leave the future infrastructure for intelligent systems in a state where the agents themselves can keep building.
 
 Cheers
-
-[![roble3's AI token usage](https://whoburnedmore.com/api/embeds/roble3?style=stats&theme=light&accent=mono&period=30d)](https://whoburnedmore.com/u/roble3?utm_source=github&utm_medium=profile&utm_campaign=usage-card)
